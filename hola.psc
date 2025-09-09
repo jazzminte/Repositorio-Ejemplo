@@ -1,3 +1,3 @@
 Algoritmo hola
-	Escribir "Hola"
+	Escribir "Hola, como estas?"
 FinAlgoritmo
