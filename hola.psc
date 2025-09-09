@@ -1,3 +1,7 @@
 Algoritmo hola
-	Escribir "Hola, como estas?"
+	Definir c Como Caracter
+	Escribir "Hola"
+	Escribir "Cual es tu color favorito?"
+	Leer c
+	Escribir "Tu favorito color es " c "!"
 FinAlgoritmo
